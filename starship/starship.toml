@@ -1,0 +1,25 @@
+add_newline = false
+
+format = "$username on $hostname $directory$git_branch$git_status$all$character"
+
+[username]
+show_always = true
+format = "[$user]($style)"
+style_user = "green bold"
+
+[hostname]
+ssh_only = false
+format = "[$hostname]($style)"
+style = "yellow bold"
+
+[directory]
+style = "blue bold italic"
+
+[cmd_duration]
+min_time = 0
+format = "took [$duration]($style)"
+style = "yellow italic"
+
+[character]
+success_symbol = "[>](bold green)"
+error_symbol = "[>](bold red)"
